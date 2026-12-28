@@ -5,188 +5,487 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yatharoop Realstate and Construction Pvt.Ltd - Building Dreams</title>
-    <meta name="description"
-        content="Premier real estate and construction services in Nepal. Building your future with excellence and trust.">
+    <meta name="description" content="Premier real estate and construction services in Nepal. Building your future with excellence and trust.">
+    <meta name="theme-color" content="#0F172A">
+    <link rel="canonical" href="https://yatharoop.com.np/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Yatharoop Realstate and Construction Pvt. Ltd">
+    <meta property="og:title" content="Yatharoop Realstate and Construction Pvt.Ltd - Building Dreams">
+    <meta property="og:description" content="Premier real estate and construction services in Nepal. Building your future with excellence and trust.">
+    <meta property="og:url" content="https://yatharoop.com.np/">
+    <meta property="og:image" content="https://yatharoop.com.np/assets/images/brand/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="/assets/images/brand/icon.ico">
+    <link rel="preload" as="image" href="assets/images/home/urlabari-town.webp" media="(min-width: 860.1px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/home/urlabari-town-mobile.webp" media="(max-width: 860px)" fetchpriority="high">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="images/x-icon" href="/images/icon.ico">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Reloading always starts at Home; opening a link to a section still goes to that section -->
+    <script>
+        if ((performance.getEntriesByType('navigation')[0] || {}).type === 'reload') {
+            history.scrollRestoration = 'manual';
+            if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+        }
+    </script>
+    <!-- Logo intro: first view of a visit only, never with reduced motion or a link to a section -->
+    <script>
+        try {
+            if (!location.hash && !sessionStorage.getItem('introSeen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+                document.documentElement.classList.add('intro');
+                sessionStorage.setItem('introSeen', '1');
+            }
+        } catch (e) { /* storage blocked: skip the intro */ }
+    </script>
+    <link rel="preload" as="image" href="assets/images/brand/logo.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Animation libraries (self-hosted), then site script -->
+    <script src="assets/js/vendor/gsap.min.js" defer></script>
+    <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="assets/js/vendor/lenis.min.js" defer></script>
+    <script src="assets/js/script.js" defer></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"Yatharoop Realstate and Construction Pvt. Ltd","url":"https://yatharoop.com.np/","logo":"https://yatharoop.com.np/assets/images/brand/logo.png","image":"https://yatharoop.com.np/assets/images/brand/share.jpg","telephone":["+9779862159865","+9779842598443"],"email":"Yatharoopconstruction@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Urlabari","addressCountry":"NP"}}</script>
 </head>
 
 <body>
+    <div class="intro-screen" aria-hidden="true"><img src="assets/images/brand/logo.png" width="500" height="500" alt=""><p class="intro-meaning"><span lang="sa">यथारूप</span>In its true form</p></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Header / Navigation -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">
-                    <a href="index.html">
-                        <img src="images/logo.png" alt="Yatharoop Logo">
-                    </a>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="index.html" style="color: var(--secondary-color);">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html" class="btn btn-primary" style="padding: 0.3rem">Contact Us</a></li>
-                </ul>
-                <div class="mobile-menu-btn">☰</div>
-            </nav>
-        </div>
+    <header class="site-header">
+        <nav class="container" aria-label="Main">
+            <a class="logo" href="#home" aria-label="Yatharoop home">
+                <img src="assets/images/brand/wordmark.webp" width="900" height="180" alt="Yatharoop Real Estate and Construction Pvt. Ltd.">
+            </a>
+            <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+            <ul class="nav-links" id="nav-links">
+                <li style="--i:0"><a href="#home" aria-current="location">Home</a></li>
+                <li style="--i:1"><a href="#about">About Us</a></li>
+                <li style="--i:2"><a href="#services">Services</a></li>
+                <li style="--i:3"><a href="#projects">Projects</a></li>
+                <li style="--i:4"><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Building the Future, Restoring the Past</h1>
-            <p>Yatharoop Realstate and Construction Pvt.Ltd brings you premium living spaces and commercial landmarks
-                designed for the modern world.</p>
-            <div class="hero-btns">
-                <a href="projects.html" class="btn btn-primary">View Projects</a>
-                <a href="contact.html" class="btn btn-outline">Get a Quote</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Brief About -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-image reveal">
-                    <img src="images/Yatharoop.png" alt="About Yatharoop">
-                </div>
-                <div class="about-text reveal">
-                    <h2 class="section-title">Welcome to Yatharoop</h2>
-                    <h3>Building Your Dreams</h3>
-                    <p>At Yatharoop Realstate and Construction, we represent trust and excellence in the Nepali
-                        construction industry. From residential homes to large-scale commercial projects, we treat every
-                        build as if it were our own.</p>
-                    <a href="about.html" class="btn btn-outline"
-                        style="background-color: transparent; color: var(--primary-color); border-color: var(--primary-color); margin-top: 1.5rem;">Read
-                        More About Us</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Teaser -->
-    <section class="section-padding" style="background-color: var(--bg-offset);">
-        <div class="container">
-            <div class="text-center reveal">
-                <h2 class="section-title">What We Do</h2>
-                <p>We provide a complete range of real estate and construction services.</p>
-            </div>
-
-            <div class="services-grid">
-                <div class="service-card reveal">
-                    <div class="service-icon"><i class="fa-solid fa-hard-hat"></i></div>
-                    <h3>Construction</h3>
-                </div>
-                <div class="service-card reveal">
-                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
-                    <h3>Real Estate</h3>
-                </div>
-                <div class="service-card reveal">
-                    <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
-                    <h3>Architecture</h3>
-                </div>
-            </div>
-
-            <div class="text-center" style="margin-top: 3rem;">
-                <a href="services.html" class="btn btn-primary">View All Services</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Teaser -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="text-center reveal">
-                <h2 class="section-title">Featured Project</h2>
-            </div>
-            <div class="projects-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 3rem auto;">
-                <div class="project-card reveal">
-                    <div class="project-image">
-                        <img src="images/project1.png" alt="Luxury Apartments">
-                    </div>
-                    <div class="project-info">
-                        <h3>The Azure Heights</h3>
-                        <p>Luxury Residential Complex</p>
-                        <a href="projects.html"
-                            style="color: var(--secondary-color); margin-top: 0.5rem; display: inline-block;">View
-                            Details &rarr;</a>
+    <main id="main">
+        <!-- Home -->
+        <section class="hero" id="home" data-tab>
+            <div class="hero-media" data-hero><div class="settle"><picture><source media="(max-width: 860px)" srcset="assets/images/home/urlabari-town-mobile.webp" width="860" height="1321"><img src="assets/images/home/urlabari-town.webp" width="2569" height="1321" alt="Aerial view of Urlabari with the hills behind the town" fetchpriority="high"></picture></div></div>
+            <!-- Blueprint that draws itself between the photograph and the headline -->
+            <svg class="blueprint" viewBox="0 0 460 432" aria-hidden="true" focusable="false">
+                <defs>
+                    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="432">
+                        <stop offset="0.46" stop-color="#0F172A"/><stop offset="0.54" stop-color="#F8FAFC"/>
+                    </linearGradient>
+                </defs>
+                <g class="axes">
+                    <g class="axis" style="--d:0.00s"><path d="M90 40V396"/><circle cx="90" cy="28" r="11"/><text x="90" y="32">A</text></g>
+                    <g class="axis" style="--d:0.12s"><path d="M150 40V396"/><circle cx="150" cy="28" r="11"/><text x="150" y="32">B</text></g>
+                    <g class="axis" style="--d:0.24s"><path d="M290 40V396"/><circle cx="290" cy="28" r="11"/><text x="290" y="32">C</text></g>
+                    <g class="axis" style="--d:0.36s"><path d="M370 40V396"/><circle cx="370" cy="28" r="11"/><text x="370" y="32">D</text></g>
+                </g>
+                <g class="draw">
+                    <path class="main" pathLength="1" style="--d:0.50s" d="M20 380H440"/>
+                    <path class="main" pathLength="1" style="--d:0.80s" d="M90 380V62H150V380"/>
+                    <path class="main" pathLength="1" style="--d:1.20s" d="M82 62V54H158V62Z"/>
+                    <path class="main" pathLength="1" style="--d:1.00s" d="M150 290H370V380"/>
+                    <path class="main" pathLength="1" style="--d:1.20s" d="M150 200H370V290"/>
+                    <path class="main" pathLength="1" style="--d:1.40s" d="M150 118H370V200"/>
+                    <path class="main" pathLength="1" style="--d:1.60s" d="M144 118V108H392V118Z"/>
+                    <path pathLength="1" style="--d:1.60s" d="M150 296H370M150 206H370"/>
+                    <path pathLength="1" style="--d:1.70s" d="M104 350V92H136V350Z"/>
+                    <path pathLength="1" style="--d:1.90s" d="M120 92V350M104 135H136M104 178H136M104 221H136M104 264H136M104 307H136"/>
+                    <path pathLength="1" style="--d:2.00s" d="M170 236H226V278H170ZM198 236V278"/>
+                    <path pathLength="1" style="--d:2.10s" d="M170 146H226V188H170ZM198 146V188"/>
+                    <path pathLength="1" style="--d:2.20s" d="M170 322H214V364H170ZM192 322V364"/>
+                    <path pathLength="1" style="--d:2.20s" d="M246 380V312H280V380M274 347V350"/>
+                    <path pathLength="1" style="--d:2.20s" d="M306 380V290M362 380V290"/>
+                    <path pathLength="1" style="--d:2.30s" d="M308 290V232H352V290M330 232V290"/>
+                    <path pathLength="1" style="--d:2.30s" d="M308 200V142H352V200M330 142V200"/>
+                    <path class="main" pathLength="1" style="--d:2.30s" d="M290 296H406V290M290 206H406V200"/>
+                    <path pathLength="1" style="--d:2.50s" d="M290 266H406V290M306 266V290M322 266V290M338 266V290M354 266V290M370 266V290M386 266V290"/>
+                    <path pathLength="1" style="--d:2.60s" d="M290 176H406V200M306 176V200M322 176V200M338 176V200M354 176V200M370 176V200M386 176V200"/>
+                    <path pathLength="1" style="--d:2.70s" d="M158 108V86H384V108M158 97H384M196 86V108M234 86V108M272 86V108M310 86V108M348 86V108"/>
+                    <path class="dim" pathLength="1" style="--d:2.90s" d="M52 62V380M46 68 58 56M46 206 58 194M46 296 58 284M46 386 58 374M60 62H82M60 200H82M60 290H82"/>
+                    <path class="dim" pathLength="1" style="--d:3.10s" d="M90 410H370M84 416 96 404M144 416 156 404M284 416 296 404M364 416 376 404"/>
+                </g>
+                <g class="levels"><path d="M424 380h22M430 380l5-7 5 7"/><text x="435" y="367">GF</text><path d="M424 290h22M430 290l5-7 5 7"/><text x="435" y="277">1F</text><path d="M424 200h22M430 200l5-7 5 7"/><text x="435" y="187">2F</text><path d="M424 108h22M430 108l5-7 5 7"/><text x="435" y="95">RF</text></g>
+            </svg>
+            <a class="scroll-cue" href="#about" aria-label="Scroll to About Us"></a>
+            <div class="container hero-content">
+                <h1><span class="line"><span class="word"><span style="--i:0">Building</span></span> <span class="word"><span style="--i:1">the</span></span> <span class="word"><span style="--i:2">Future,</span></span></span> <span class="line"><span class="word"><span style="--i:3">Restoring</span></span> <span class="word"><span style="--i:4">the</span></span> <span class="word"><span style="--i:5">Past</span></span></span></h1>
+                <div class="hero-foot">
+                    <p>Yatharoop Realstate and Construction Pvt.Ltd brings you premium living spaces and commercial landmarks designed for the modern world.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Get a Quote</a>
                     </div>
                 </div>
             </div>
-            <div class="text-center">
-                <a href="projects.html" class="btn btn-outline"
-                    style="background-color: transparent; color: var(--primary-color); border-color: var(--primary-color);">View
-                    Portfolio</a>
+        </section>
+
+        <!-- About Us -->
+        <div id="about" data-tab>
+        <section class="section">
+            <div class="container about-grid">
+                <div class="frame" data-clip><div class="zoom"><img src="assets/images/about/temple.webp" width="512" height="640" alt="Newly finished pagoda-style temple in red brick with a gilded roof" loading="lazy" decoding="async" data-parallax></div></div>
+                <div class="about-text">
+                    <h2 class="section-title" data-words>Welcome to Yatharoop</h2>
+                    <div data-stagger>
+                        <h3>Building Your Dreams</h3>
+                        <p>At Yatharoop Realstate and Construction, we represent trust and excellence in the Nepali construction industry. From residential homes to large-scale commercial projects, we treat every build as if it were our own.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-offset">
+            <div class="container about-grid about-flip">
+                <div class="about-text">
+                    <h2 class="section-title" data-words>Who We Are</h2>
+                    <div data-stagger>
+                        <dl class="meaning">
+                            <dt><span lang="sa">यथारूप</span> Yatharoop</dt>
+                            <dd>In its true form. Accurate, exact, as it actually is. <span>From Sanskrit</span></dd>
+                        </dl>
+                        <h3>Excellence in Every Brick</h3>
+                        <p>We are an Urlabari-based construction company that has worked on both government and private projects.</p>
+                        <p>At Yatharoop Realstate and Construction, we believe that a building is more than just walls and a roof. It is a space for life to unfold. With years of experience in the construction industry, we are dedicated to delivering quality, safety, and innovation in every project.</p>
+                        <p>From residential complexes to commercial high-rises, our commitment to sustainable development and architectural excellence stands unwavering.</p>
+                        <div class="stats">
+                            <div class="stat-item"><span class="stat-number">10+</span><p>Projects Completed</p></div>
+                            <div class="stat-item"><span class="stat-number">4+</span><p>Years Experience</p></div>
+                            <div class="stat-item"><span class="stat-number">100%</span><p>Client Satisfaction</p></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map: nepal-geojson, Copyright (c) 2018 Aashish Manandhar, MIT License -->
+                <figure class="nepal-map" data-stagger>
+                    <svg viewBox="0 0 800 522" role="img" aria-label="Map of Nepal with Urlabari marked in Koshi Province in the east">
+                        <g class="provinces">
+                        <path d="M433.5 349.2L447.4 351.6L453.6 363.1L452.4 377.3L449.6 380.7L449.9 383.4L460.5 387.8L462.3 386.3L463.6 388.7L465.5 386.2L467.8 385.8L469.6 387.2L469.6 389.4L472.7 391.3L479.7 392.7L480.8 394.7L480.2 397.1L488.6 400.3L486.3 402.1L486.4 404.1L491.1 404.1L493.3 402.2L501.8 402.5L500.3 408.8L503.2 414.1L515.5 415.9L522.6 410.7L526.4 411.9L538.7 403.4L539.6 404.8L543.7 402.0L545.1 404.5L550.4 406.1L552.8 408.3L553.7 426.1L560.2 429.1L561.5 431.2L564.8 430.8L564.8 435.0L571.8 429.6L573.7 429.9L575.1 425.9L581.7 424.6L592.0 428.7L593.2 430.6L597.1 430.1L598.8 432.6L601.1 432.8L602.1 430.8L605.1 429.7L611.0 429.7L611.6 431.0L626.3 437.8L630.5 438.2L633.6 442.8L644.7 447.7L648.4 450.7L650.4 449.1L652.6 447.0L658.5 449.0L664.3 446.5L664.2 444.2L666.1 443.8L672.1 427.8L675.3 424.1L677.0 418.8L671.4 419.0L671.0 416.8L668.2 416.1L666.8 413.6L665.3 417.4L660.2 421.7L658.3 419.4L654.8 419.8L651.2 422.3L649.1 419.6L643.9 422.0L642.1 419.8L642.6 416.3L636.5 412.5L636.3 407.8L632.5 400.5L622.3 400.5L605.3 395.4L603.9 397.2L603.7 395.7L596.6 390.1L589.7 386.6L578.1 385.4L572.8 374.8L568.1 372.4L565.9 374.2L563.2 370.2L561.5 370.6L553.0 367.2L544.2 372.9L530.1 372.5L531.4 368.9L527.7 370.4L525.9 368.0L516.9 364.1L508.8 363.7L507.2 361.1L501.2 361.4L493.2 352.5L491.8 348.8L478.4 348.9L465.4 342.7L464.1 340.8L458.2 339.9L456.5 341.4L450.0 341.7L447.8 339.5L441.4 338.1L438.9 343.1L440.2 343.9L439.4 346.3L436.2 346.8L433.5 349.2Z"/>
+                        <path d="M380.0 330.8L381.2 332.5L383.6 331.0L384.8 332.0L382.1 335.3L381.3 339.5L383.0 340.4L389.8 341.1L392.7 340.0L397.4 331.9L401.5 332.0L401.9 335.3L407.3 337.1L408.0 340.2L409.9 338.7L412.1 339.4L415.6 346.3L430.1 347.9L433.0 349.7L436.2 346.8L439.4 346.3L440.2 343.9L438.9 343.1L442.0 337.9L448.1 339.6L450.0 341.7L456.5 341.4L458.2 339.9L464.1 340.8L465.4 342.7L478.4 348.9L491.3 348.7L497.8 358.7L501.2 361.4L507.2 361.1L508.8 363.7L516.9 364.1L525.9 368.0L527.7 370.4L531.4 368.9L530.1 372.5L544.2 372.9L553.0 367.2L561.5 370.6L562.7 370.0L565.9 374.2L568.1 372.4L572.8 374.8L578.1 385.4L589.7 386.6L596.6 390.1L603.7 395.7L603.9 397.2L606.5 393.3L612.8 392.2L614.1 390.4L615.6 384.4L612.6 380.8L613.2 377.6L608.3 376.3L610.2 375.7L612.0 372.4L614.1 372.5L616.0 368.5L612.0 366.0L611.3 363.0L604.5 359.9L600.9 362.2L598.4 360.8L602.0 356.5L599.8 352.0L600.1 346.4L604.3 338.5L613.0 330.9L615.6 325.7L620.6 322.1L622.7 315.2L626.1 312.8L630.0 312.9L631.6 310.8L633.7 305.8L633.2 300.7L630.7 299.4L632.4 288.4L628.4 284.4L623.7 285.4L622.2 288.6L618.5 289.6L614.7 286.1L611.9 286.2L610.7 283.5L609.0 285.2L606.5 282.1L601.2 282.5L598.4 270.9L599.9 268.6L596.0 260.8L595.9 263.8L592.3 265.9L590.9 268.9L586.5 269.7L587.8 272.6L586.3 277.6L590.8 286.9L585.4 289.1L584.8 290.7L577.9 288.9L573.5 285.8L576.5 280.2L569.3 273.7L569.0 267.9L566.4 266.3L563.9 259.6L557.5 257.1L554.8 253.5L551.1 237.6L548.9 238.0L548.8 241.6L547.2 242.0L545.9 245.0L546.5 246.7L541.3 251.8L540.2 246.3L531.8 243.3L523.2 244.0L519.2 249.4L515.9 246.7L510.4 248.4L507.4 247.5L502.5 242.7L500.4 244.1L491.1 242.2L487.3 244.8L486.6 249.1L479.7 256.3L480.6 259.0L478.9 265.6L474.9 268.3L468.5 266.9L465.3 275.1L465.6 278.9L458.9 284.4L458.0 290.7L462.1 299.9L460.7 299.4L457.6 301.6L455.4 301.0L452.0 299.5L450.8 296.1L447.3 292.9L444.0 292.8L437.1 299.5L429.8 299.3L429.2 302.6L432.9 305.4L430.8 305.2L428.3 307.9L428.8 310.9L427.7 312.2L424.6 313.7L419.8 312.2L407.0 319.1L397.9 328.5L380.5 329.0L380.0 330.8Z"/>
+                        <path d="M280.5 223.5L284.0 227.4L280.9 227.8L283.8 231.9L284.6 235.9L286.5 236.1L288.2 240.4L298.5 245.1L301.5 251.5L304.7 252.4L309.4 249.4L318.5 259.2L326.5 258.2L328.4 261.6L331.4 260.5L332.4 265.7L335.3 266.0L336.0 267.4L341.1 265.7L345.3 270.5L347.8 271.0L346.2 275.6L350.4 278.2L349.6 280.3L347.4 282.3L342.1 283.4L338.7 281.6L334.6 285.4L334.7 286.9L338.6 287.8L341.0 286.0L342.1 287.6L343.0 286.3L344.1 287.5L347.1 286.1L351.3 287.4L352.8 290.2L354.8 290.1L356.6 287.5L360.8 288.3L363.1 290.3L365.8 289.6L369.8 293.5L372.9 293.8L375.7 291.8L390.6 294.9L386.8 306.5L383.1 307.1L380.6 309.1L372.6 308.6L371.6 311.0L363.6 310.0L361.4 311.9L361.1 314.2L374.2 317.3L373.5 322.1L375.2 322.4L376.6 326.6L380.3 327.4L380.4 329.2L397.9 328.5L407.0 319.1L419.8 312.2L424.6 313.7L427.7 312.2L428.8 310.9L428.3 307.9L430.8 305.2L432.9 305.4L429.2 302.6L429.8 299.3L437.1 299.5L444.0 292.8L447.3 292.9L450.8 296.1L452.0 299.5L455.4 301.0L457.6 301.6L460.7 299.4L462.1 299.9L458.0 290.7L458.9 284.6L465.6 278.9L465.3 275.1L468.5 266.9L474.9 268.3L478.9 265.6L480.6 259.0L479.7 256.3L486.2 249.7L487.1 245.2L489.4 243.1L494.0 241.5L495.5 236.7L492.7 230.2L495.0 226.6L498.0 226.3L499.4 221.6L501.0 221.3L501.5 217.5L500.1 215.0L502.0 211.5L501.1 209.6L498.0 209.2L494.9 205.1L491.1 206.5L488.9 205.3L482.4 212.7L482.2 214.7L478.7 216.1L477.4 214.5L469.4 217.0L454.4 210.3L455.0 206.6L451.6 205.1L447.5 199.6L442.3 199.5L440.7 197.8L434.8 199.4L431.7 197.6L429.8 195.8L429.5 190.1L425.8 188.9L426.3 186.6L421.8 186.2L420.4 184.8L418.8 185.7L412.7 182.1L409.0 182.6L411.9 168.4L409.5 165.3L405.8 165.6L407.1 157.6L404.7 156.6L403.5 150.5L406.6 147.6L407.1 144.6L400.5 144.7L398.5 143.7L398.8 140.1L391.9 138.1L390.0 139.6L386.8 138.4L387.7 136.5L384.3 134.9L382.9 136.3L378.8 135.5L373.3 138.2L369.9 138.1L368.2 143.7L360.5 144.3L354.8 148.7L357.1 157.2L351.4 160.1L352.7 163.4L351.0 166.6L350.9 172.5L349.1 172.6L340.2 183.8L340.2 187.3L338.4 187.9L338.6 194.0L329.4 196.8L326.8 199.8L318.6 201.1L314.5 198.8L312.3 200.0L306.1 198.5L306.5 203.9L303.6 206.6L303.0 211.1L289.0 212.1L288.1 215.3L290.9 218.0L289.7 220.7L284.7 218.1L284.0 222.3L280.5 223.5Z"/>
+                        <path d="M106.6 236.3L121.4 240.7L123.4 244.3L123.4 248.4L131.4 258.0L131.9 261.1L129.9 261.4L132.2 263.2L131.4 264.9L136.2 264.0L136.9 260.4L142.5 261.2L144.4 264.9L147.2 266.7L147.5 270.9L162.4 280.2L167.6 280.9L185.7 295.1L189.5 294.6L193.7 287.3L203.0 287.9L207.9 293.7L215.9 296.1L231.0 306.9L234.4 311.1L240.2 314.3L249.1 313.3L260.1 309.6L264.3 309.9L264.8 316.1L267.1 318.6L267.0 321.6L268.7 324.2L267.2 328.5L268.2 331.2L266.8 333.4L285.2 333.7L287.5 337.0L295.4 339.4L309.9 338.8L318.1 346.6L317.9 349.0L321.0 351.8L325.9 351.1L328.8 347.5L331.0 343.1L328.8 340.4L330.4 336.2L351.0 337.3L375.2 350.3L378.8 347.3L378.8 346.1L375.8 345.5L375.3 341.6L381.4 339.3L382.3 334.8L384.9 332.7L383.6 331.0L380.3 332.0L380.3 327.4L376.6 326.6L375.2 322.4L373.5 322.1L374.2 317.3L361.1 314.2L361.4 311.9L363.6 310.0L371.6 311.0L372.6 308.6L380.6 309.1L383.1 307.1L386.8 306.5L390.6 294.9L375.7 291.8L372.9 293.8L369.8 293.5L365.8 289.6L363.1 290.3L360.8 288.3L356.6 287.5L354.8 290.1L352.8 290.2L351.3 287.4L347.1 286.1L344.1 287.5L343.0 286.3L342.1 287.6L341.0 286.0L338.6 287.8L334.7 286.9L334.6 285.4L338.7 281.6L342.1 283.4L347.4 282.3L349.7 280.1L350.4 278.2L346.2 275.6L347.8 271.0L344.9 269.8L341.1 265.7L336.0 267.4L335.3 266.0L332.4 265.7L331.4 260.5L328.4 261.6L326.5 258.2L318.5 259.2L309.4 249.4L305.0 252.3L302.5 252.0L298.5 245.1L288.2 240.4L286.5 236.1L284.6 235.9L283.8 231.9L280.9 227.8L284.0 227.4L280.5 223.5L284.0 222.3L284.7 218.1L289.7 220.7L290.9 218.0L288.1 215.3L289.0 212.1L303.0 211.1L303.6 206.6L306.5 203.9L305.7 199.0L302.8 198.9L299.9 194.0L290.2 192.1L287.0 189.2L280.2 189.0L279.3 190.6L274.6 189.1L269.6 191.1L267.2 187.4L263.1 185.5L260.7 186.9L257.8 185.3L255.2 189.7L255.7 191.5L250.1 196.0L250.5 198.6L254.0 198.7L255.4 202.5L253.6 206.8L249.5 209.5L242.8 206.3L239.4 206.5L238.5 208.0L245.0 211.3L248.7 211.3L250.1 213.2L251.7 212.7L252.0 215.8L247.6 217.5L247.5 219.2L243.9 219.4L240.7 222.9L236.2 222.1L233.9 228.8L232.0 229.6L232.5 232.6L230.0 233.5L233.1 238.8L231.3 242.9L236.6 253.2L233.6 258.9L227.0 255.5L225.9 252.4L220.0 253.3L213.1 251.9L211.0 253.2L205.8 251.5L201.2 253.3L197.9 262.1L196.6 262.1L187.8 254.2L183.4 253.3L181.0 249.6L176.7 249.0L172.2 245.1L174.1 239.3L162.8 233.3L149.3 222.2L143.2 218.9L140.7 214.8L131.5 210.3L128.4 206.7L128.2 209.5L122.5 213.7L116.8 222.8L109.0 230.4L106.6 236.3Z"/>
+                        <path d="M99.3 177.4L110.7 187.7L114.5 184.9L115.9 189.5L117.6 188.9L120.3 190.8L120.7 186.2L124.0 191.6L123.0 193.4L126.8 200.8L126.4 202.8L131.5 210.3L140.7 214.8L143.2 218.9L149.3 222.2L162.8 233.3L174.1 239.3L172.2 245.1L176.7 249.0L181.0 249.6L183.4 253.3L187.8 254.2L197.0 262.3L201.2 253.3L205.8 251.5L211.0 253.2L213.1 251.9L220.0 253.3L225.9 252.4L227.0 255.5L233.9 258.7L236.6 253.2L231.3 242.9L233.1 238.8L230.0 233.5L232.5 232.6L232.0 229.6L233.9 228.8L236.2 222.1L240.7 222.9L243.9 219.4L247.3 219.0L249.4 216.2L252.0 215.8L251.7 212.7L250.1 213.2L248.7 211.3L245.0 211.3L238.5 208.0L239.4 206.5L242.8 206.3L249.5 209.5L253.6 206.8L255.4 202.5L254.0 198.7L250.5 198.6L250.1 196.0L255.7 191.5L255.2 189.7L257.8 185.3L260.7 186.9L263.1 185.4L266.9 187.2L269.6 191.1L274.6 189.1L279.3 190.6L280.2 189.0L287.0 189.2L290.2 192.1L299.9 194.0L302.8 198.9L308.8 198.4L312.3 200.0L314.5 198.8L318.2 201.1L326.8 199.8L329.4 196.8L338.6 194.0L338.4 187.9L340.2 187.3L340.2 183.8L349.1 172.6L350.9 172.5L351.0 166.6L352.7 163.4L351.4 160.1L357.1 157.2L355.6 151.8L352.4 153.7L350.2 151.3L347.5 151.5L346.3 148.7L341.6 147.2L341.1 143.0L338.4 140.4L336.5 141.0L334.1 137.3L334.5 133.6L331.9 132.1L332.7 127.1L331.5 125.0L327.4 124.2L324.9 120.3L325.1 117.3L322.4 115.8L317.7 115.8L316.3 111.6L318.6 109.2L313.2 107.3L312.8 105.1L307.2 106.2L306.5 103.3L303.3 102.8L299.6 105.3L292.9 98.2L287.3 98.6L285.7 94.3L278.8 96.5L275.5 96.1L274.8 92.8L269.3 91.5L268.4 87.7L262.3 87.9L263.0 84.9L266.6 82.5L265.7 79.9L262.8 78.0L256.1 79.9L257.9 76.2L254.0 74.0L250.1 67.0L247.2 65.4L244.5 67.8L239.4 64.0L234.3 59.4L231.1 60.8L228.3 57.1L224.9 57.8L223.5 55.4L220.3 53.9L212.9 54.7L212.4 53.2L214.3 50.0L212.6 49.0L216.1 45.5L213.9 44.5L214.0 41.3L211.2 41.3L208.8 37.6L206.1 36.5L208.6 29.3L206.8 24.6L204.6 23.2L201.8 25.8L198.0 24.8L195.8 27.4L191.6 23.2L189.3 24.3L183.1 20.9L172.6 19.9L170.3 17.6L160.5 13.7L158.8 17.2L154.5 15.9L153.8 21.8L147.6 20.9L143.4 17.0L140.0 16.7L139.1 19.2L141.8 20.7L138.6 22.2L138.9 27.4L141.1 28.6L139.2 30.4L140.6 32.0L138.5 34.8L138.8 39.4L132.7 45.6L130.2 44.2L125.4 46.1L128.6 50.3L126.9 57.0L135.1 61.2L139.5 59.7L144.9 61.9L146.1 65.1L144.4 67.3L144.4 73.0L145.5 74.0L148.8 74.0L150.6 70.4L166.6 67.6L169.6 71.7L177.1 72.4L176.8 78.6L172.9 79.2L170.6 91.4L167.9 97.9L169.3 102.8L176.8 106.9L177.3 110.6L175.5 115.6L177.7 119.6L178.1 123.7L172.0 134.7L164.0 136.3L161.0 130.7L157.0 131.3L155.1 133.2L153.8 132.5L145.7 141.6L148.1 142.8L147.0 149.2L148.5 154.2L155.1 157.1L145.8 162.6L140.7 168.9L140.3 171.3L143.7 177.5L151.8 186.6L154.2 193.0L156.5 195.4L156.3 197.5L150.9 198.4L151.9 196.9L150.3 194.9L150.8 192.2L145.2 186.9L145.4 182.7L142.1 180.9L134.7 182.9L129.8 179.1L126.1 181.5L124.5 180.4L121.0 181.3L117.0 179.6L112.1 174.9L105.6 173.6L99.3 177.4Z"/>
+                        <path d="M10.1 183.3L12.0 184.4L10.9 187.1L12.4 189.7L16.4 189.3L25.4 197.1L29.5 197.4L30.2 200.9L35.5 203.8L36.1 207.1L39.7 210.7L48.1 211.2L50.6 216.0L52.7 216.6L54.4 219.4L56.0 217.6L53.3 207.3L56.6 204.7L59.4 204.5L61.5 205.4L62.1 208.8L67.4 210.2L69.0 209.4L71.8 216.0L78.0 217.8L80.7 222.2L87.9 226.2L87.8 224.1L90.8 224.2L92.4 229.5L95.4 228.6L94.6 229.8L96.5 231.0L98.9 230.0L97.6 232.1L102.5 230.5L102.3 232.4L104.3 233.1L102.5 234.1L104.3 236.3L104.6 234.7L106.6 236.3L109.0 230.4L114.2 226.1L122.5 213.7L127.1 210.7L128.6 207.5L123.1 193.8L124.0 191.6L120.7 186.2L120.3 190.8L117.6 188.9L115.9 189.5L114.5 184.9L112.9 187.2L110.5 187.6L99.5 177.9L100.8 176.0L103.0 176.0L105.6 173.6L112.1 174.9L117.0 179.6L121.0 181.3L124.5 180.4L126.1 181.5L129.8 179.1L134.7 182.9L142.1 180.9L145.4 182.7L145.2 186.9L150.8 192.2L150.3 194.9L151.9 196.9L150.9 198.4L156.6 196.8L151.8 186.6L143.7 177.5L140.3 171.3L140.7 168.9L145.8 162.6L155.1 157.1L148.5 154.2L147.0 149.2L148.1 142.8L145.7 141.6L153.8 132.5L155.1 133.2L157.0 131.3L161.0 130.7L164.0 136.3L172.0 134.7L178.1 123.4L175.5 115.6L177.3 110.6L176.8 106.9L169.3 102.8L167.9 97.9L170.6 91.4L172.9 79.2L176.6 78.9L177.2 72.5L169.6 71.7L166.6 67.6L158.7 69.2L150.6 70.4L148.8 74.0L145.5 74.0L144.4 73.0L144.4 67.3L146.0 64.9L143.5 61.1L139.5 59.7L135.1 61.2L126.9 57.0L123.9 58.5L125.0 60.1L122.3 61.4L120.1 59.8L118.6 60.8L113.1 60.1L109.7 56.3L111.4 52.4L109.0 50.9L108.9 46.1L105.2 42.5L103.7 35.3L99.0 32.7L94.1 33.3L91.9 29.1L88.7 29.4L87.4 28.0L81.9 27.0L75.4 18.6L71.1 17.1L63.2 10.9L56.9 13.3L55.4 15.9L56.5 16.8L60.5 13.7L63.8 13.9L68.9 24.9L77.4 28.8L78.1 31.8L88.4 44.6L89.3 47.8L86.0 49.5L86.0 51.0L82.2 52.4L77.9 56.8L76.4 61.7L74.1 62.1L70.0 66.7L65.3 65.9L62.0 67.4L58.1 78.4L53.7 81.4L52.4 84.3L46.8 83.2L44.1 84.5L43.1 88.4L40.3 89.4L42.0 97.6L45.3 101.3L44.4 106.4L41.5 110.0L38.3 110.9L39.4 113.5L32.9 119.3L34.2 121.8L31.7 121.2L28.4 122.9L28.4 126.1L31.5 128.4L31.9 133.2L35.6 137.0L33.1 145.8L33.6 149.2L29.1 147.0L31.3 155.4L28.5 158.0L23.3 156.0L19.1 160.1L15.6 172.0L10.1 183.3Z"/>
+                        <path class="is-home" d="M598.4 360.8L600.9 362.2L604.5 359.9L611.3 363.0L612.0 366.0L616.0 368.5L614.1 372.5L612.0 372.4L610.2 375.7L608.3 376.3L613.2 377.6L612.6 380.8L615.6 384.4L614.1 390.4L612.8 392.2L606.5 393.3L605.4 395.5L622.3 400.5L632.5 400.5L636.3 407.8L636.5 412.5L642.6 416.3L642.1 419.8L643.9 422.0L649.1 419.6L651.2 422.3L654.8 419.8L658.3 419.4L660.2 421.7L665.3 417.4L666.3 413.4L668.2 416.1L671.0 416.8L671.4 419.0L677.0 418.8L666.1 443.8L667.6 443.7L668.4 440.4L676.0 438.9L678.9 433.1L680.4 433.1L681.5 433.8L683.7 448.5L690.6 453.0L699.0 452.0L699.7 456.1L704.3 456.8L707.2 459.0L708.7 457.8L709.4 452.8L711.9 451.1L721.1 449.4L726.8 451.3L732.1 455.5L736.8 454.1L737.0 452.7L739.4 452.1L739.6 449.7L744.9 452.6L745.8 451.4L747.6 452.3L750.2 446.0L755.7 449.4L759.9 444.1L763.7 451.5L769.6 454.3L769.9 456.8L771.8 457.6L779.5 449.4L780.5 436.4L782.8 434.4L785.8 427.3L788.3 413.3L786.3 405.6L786.9 402.7L783.2 399.2L783.9 396.8L781.6 393.5L782.8 389.9L778.8 387.2L777.5 384.4L773.7 384.0L772.3 378.8L769.1 375.9L771.8 369.6L771.4 364.7L773.3 357.3L776.3 352.2L775.2 349.3L774.9 344.0L777.2 341.6L774.3 334.1L777.6 325.2L780.7 322.2L783.9 315.9L785.1 308.3L787.2 307.1L788.7 302.5L786.8 299.0L789.5 296.8L786.0 293.9L782.4 292.2L779.1 294.0L777.9 291.0L776.0 291.8L772.8 289.8L768.2 291.7L763.4 288.5L757.0 289.1L756.4 285.3L754.4 284.9L743.7 300.6L738.0 300.4L738.1 297.1L735.1 297.5L732.8 299.8L730.8 298.9L730.3 295.1L728.1 293.8L725.8 296.3L721.0 296.2L717.5 298.6L713.1 297.6L715.6 296.3L714.4 294.7L708.6 298.1L705.0 298.3L699.3 295.6L696.2 298.9L690.9 298.6L685.0 296.1L684.6 293.0L678.1 285.0L668.3 283.4L667.4 280.6L663.8 279.3L661.8 276.5L658.6 277.6L651.2 275.4L651.9 271.0L649.5 268.1L644.5 267.7L639.6 271.6L637.0 271.1L636.7 268.5L633.9 267.2L632.7 267.9L632.9 271.9L629.8 274.4L627.8 282.8L628.6 285.6L632.4 288.4L630.7 299.4L633.2 300.7L633.6 306.0L630.2 312.7L625.9 312.8L622.7 315.2L620.6 322.1L615.6 325.7L613.0 330.9L604.0 338.9L600.1 346.4L599.8 352.0L602.0 356.5L598.4 360.8Z"/>
+                        </g>
+                        <g class="pin" transform="translate(732.6 424.0)">
+                            <circle class="pulse" r="16"/>
+                            <path d="M0 0C-6-13-19-21-19-36a19 19 0 1 1 38 0C19-21 6-13 0 0Z"/>
+                            <path class="pin-icon" d="M-9-36 0-44l9 8M-6-38v11H6v-11"/>
+                            <text y="70" text-anchor="middle">Urlabari</text>
+                        </g>
+                    </svg>
+                    <figcaption>
+                        <span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12 16 5l12 7M4 12h24M7 12v12M13 12v12M19 12v12M25 12v12M4 27h24"/></svg>Government projects</span>
+                        <span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 15 16 5l13 10M6 13v14h20V13M13 27v-8h6v8"/></svg>Private projects</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section why-us">
+            <div class="container">
+                <h2 class="section-title" data-words>Why Choose Us</h2>
+                <div class="features-grid" data-stagger>
+                    <div class="feature-item"><h3>On-Time Delivery</h3><p>We respect your time and ensure all projects are completed within the stipulated timeline.</p></div>
+                    <div class="feature-item"><h3>Transparent Pricing</h3><p>No hidden costs. We provide detailed estimates and maintain complete financial transparency.</p></div>
+                    <div class="feature-item"><h3>Expert Team</h3><p>Our team comprises seasoned engineers, architects, and skilled labor committed to perfection.</p></div>
+                    <div class="feature-item"><h3>Quality Materials</h3><p>We never compromise on the quality of materials, ensuring longevity and safety.</p></div>
+                    <div class="feature-item"><h3>Vastu Consultation</h3><p>We care about Vastu. We consult Vastu experts on residential projects and other buildings, so the layout is considered from the planning stage.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container testimonial">
+                <h2>Client Stories</h2>
+                <figure data-stagger>
+                    <blockquote><p>“The house renovation is better than I expected.”</p></blockquote>
+                    <figcaption>Nirwan Budhathoki <span>House renovation</span></figcaption>
+                </figure>
+            </div>
+        </section>
+        </div>
+
+        <!-- Services -->
+        <div id="services" data-tab>
+        <section class="section-offset services">
+            <div class="container section-head">
+                <h2 class="section-title" data-words>Our Services</h2>
+                <p>Comprehensive construction and real estate solutions tailored to your needs.</p>
+            </div>
+            <div class="service-panels">
+            <a class="service-panel" id="construction" href="#contact" data-subject="Construction">
+                <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/construction.webp" width="1000" height="1232" alt="Three-storey white house nearing completion, seen from above" loading="lazy" decoding="async" data-parallax></div></div>
+                <div class="service-panel-text">
+                    <h3>Construction <svg class="arrow" viewBox="0 0 28 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5"/></svg></h3>
+                    <p>Full-scale construction services for residential, commercial, and industrial projects with a focus on quality assurance.</p>
+                    <span class="panel-cta">Get a Quote</span>
+                </div>
+            </a>
+            <a class="service-panel" id="real-estate" href="#contact" data-subject="Real Estate">
+                <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/real-estate.webp" width="520" height="682" alt="White multi-storey family house with balconies and a gated wall" loading="lazy" decoding="async" data-parallax></div></div>
+                <div class="service-panel-text">
+                    <h3>Real Estate <svg class="arrow" viewBox="0 0 28 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5"/></svg></h3>
+                    <p>Helping you buy, sell, and rent properties with ease. We connect you with the best spaces in the market.</p>
+                    <span class="panel-cta">Get a Quote</span>
+                </div>
+            </a>
+            <a class="service-panel" id="architecture" href="#contact" data-subject="Architecture &amp; Design">
+                <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/architecture.webp" width="590" height="760" alt="Architectural render of a modern three-storey house with a roof terrace" loading="lazy" decoding="async" data-parallax></div></div>
+                <div class="service-panel-text">
+                    <h3>Architecture &amp; Design <svg class="arrow" viewBox="0 0 28 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5"/></svg></h3>
+                    <p>Innovative architectural planning and interior design services to bring your vision to life before ground is even broken.</p>
+                    <span class="panel-cta">Get a Quote</span>
+                </div>
+            </a>
+            <a class="service-panel" id="consultation" href="#contact" data-subject="Consultation">
+                <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/site-consultation.webp" width="580" height="720" alt="House wall opened up during structural renovation work" loading="lazy" decoding="async" data-parallax></div></div>
+                <div class="service-panel-text">
+                    <h3>Consultation <svg class="arrow" viewBox="0 0 28 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5"/></svg></h3>
+                    <p>Expert advice on property investment, legal compliance, and construction management.</p>
+                    <span class="panel-cta">Get a Quote</span>
+                </div>
+            </a>
+            </div>
+        </section>
+
+        <section class="section" id="what-we-build">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title" data-words>What We Build</h2>
+                    <p>Residential, commercial, and industrial projects with a focus on quality assurance.</p>
+                </div>
+                <div class="types types-home">
+                    <figure class="type-commercial">
+                        <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/commercial-building.webp" width="1178" height="1080" alt="Architectural render of a five-storey commercial building with a glass lift tower" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Commercial Buildings</h3></figcaption>
+                    </figure>
+                    <figure class="">
+                        <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/warehouse.webp" width="960" height="720" alt="Steel-truss warehouse under construction" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Warehouses &amp; Industrial Buildings</h3></figcaption>
+                    </figure>
+                    <figure class="">
+                        <div class="frame" data-clip><div class="zoom"><img src="assets/images/services/house-3d-design.webp" width="821" height="458" alt="3D model of a two-storey family house with a garden" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Homes</h3></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <!-- Projects -->
+        <div id="projects" data-tab>
+        <div class="projects-intro">
+            <div class="container section-head">
+                <h2 class="section-title" data-words>Our Projects</h2>
+                <p>A glimpse into our portfolio of excellence.</p>
             </div>
         </div>
-    </section>
+
+        <section class="feature on-dark" id="renovation">
+            <div class="feature-stage">
+                <div class="feature-media"><div class="tilt"><img src="assets/images/projects/renovation-concept.webp" width="1280" height="853" alt="Design concept of the renovated house with white walls, a charcoal stair tower and curved balconies" loading="lazy" decoding="async"></div></div>
+                <div class="container feature-text">
+                    <p class="feature-label">Renovation in Progress</p>
+                    <h2>House Renovation</h2>
+                    <div class="feature-row">
+                        <p>Design concept for the finished house</p>
+                        <a href="#contact" class="btn btn-primary" data-subject="House Renovation">Enquire About This Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="renovation">
+            <div class="container renovation-grid">
+                <figure>
+                    <div class="frame" data-clip><div class="zoom"><img src="assets/images/projects/renovation-1.webp" width="1280" height="720" alt="Excavation beside the outer wall of the existing house" loading="lazy" decoding="async"></div></div>
+                    <figcaption>Excavation beside the existing house</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame" data-clip><div class="zoom"><img src="assets/images/projects/renovation-2.webp" width="1280" height="720" alt="Opened wall, new brick base and steel reinforcement for columns" loading="lazy" decoding="async"></div></div>
+                    <figcaption>New brick base and column reinforcement</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Before and after -->
+        <section class="section section-offset" id="before-after">
+            <div class="container before-after">
+                <h2 class="section-title" data-words>Before and After</h2>
+                <figure>
+                    <div class="frame" data-clip><div class="zoom"><img src="assets/images/projects/before.webp" width="452" height="360" alt="Single-storey house with an ageing boundary wall and exposed columns" loading="lazy" decoding="async"></div></div>
+                    <figcaption>Before</figcaption>
+                </figure>
+                <figure>
+                    <div class="frame" data-clip><div class="zoom"><img src="assets/images/projects/after.webp" width="452" height="360" alt="Finished multi-storey house with brick accents and glass balconies" loading="lazy" decoding="async"></div></div>
+                    <figcaption>After</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section" id="more-work">
+            <div class="container">
+                <h2 class="section-title" data-words>More of Our Work</h2>
+                <div class="types work">
+                    <figure class="">
+                        <div class="frame" data-depth><div class="zoom"><img src="assets/images/projects/family-residence.webp" width="1024" height="682" alt="White multi-storey family house with balconies and a gated wall" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Family Residence</h3></figcaption>
+                    </figure>
+                    <figure class="">
+                        <div class="frame" data-depth><div class="zoom"><img src="assets/images/services/construction.webp" width="1000" height="1232" alt="Three-storey white house nearing completion, seen from above" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>House Under Construction</h3></figcaption>
+                    </figure>
+                    <figure class="">
+                        <div class="frame" data-depth><div class="zoom"><img src="assets/images/services/warehouse.webp" width="960" height="720" alt="Steel-truss warehouse under construction" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Steel Warehouse</h3></figcaption>
+                    </figure>
+                    <figure class="">
+                        <div class="frame" data-depth><div class="zoom"><img src="assets/images/projects/temple.webp" width="960" height="640" alt="Pagoda-style temple in red brick with a gilded roof" loading="lazy" decoding="async" data-parallax></div></div>
+                        <figcaption><h3>Pagoda-Style Temple</h3></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <!-- Contact Us -->
+        <div id="contact" data-tab>
+        <section class="section section-offset">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title" data-words>Get in Touch</h2>
+                    <p>We'd love to hear from you. Reach out to us for any inquiries.</p>
+                </div>
+                <div class="contact-page-grid">
+                <div>
+                    <h3>Contact Information</h3>
+                    <p>Have questions about our services or projects? Connect with our team directly.</p>
+                    <dl class="contact-list" data-stagger>
+                    <div>
+                        <dt>Our Location</dt>
+                        <dd><a class="underline" href="https://www.google.com/maps/search/?api=1&amp;query=Urlabari%2C+Nepal" target="_blank" rel="noopener noreferrer">Urlabari, Nepal</a></dd>
+                    </div>
+                    <div>
+                        <dt>Call or WhatsApp</dt>
+                        <dd><a class="underline" href="tel:+9779862159865">+977 9862159865</a><br><a class="underline" href="tel:+9779842598443">+977 9842598443</a></dd>
+                    </div>
+                    <div>
+                        <dt>Send an Email</dt>
+                        <dd><a class="underline" href="mailto:Yatharoopconstruction@gmail.com">Yatharoopconstruction@gmail.com</a></dd>
+                    </div>
+                </dl>
+                </div>
+                <div>
+                    <h3>Send us a message</h3>
+                    <form class="contact-form" action="https://formsubmit.co/Yatharoopconstruction@gmail.com" method="POST">
+                        <!-- Hidden FormSubmit Configuration -->
+                        <input type="hidden" name="_subject" value="New Contact Form Submission - Yatharoop">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_autoresponse" value="Thank you for contacting Yatharoop Realstate and Construction. We have received your message and will get back to you soon.">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" name="name" class="form-input" placeholder="Enter your name" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" name="email" class="form-input" placeholder="Enter your email" autocomplete="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" name="subject" class="form-input" placeholder="What is this about?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" name="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark submit-btn">Send Message</button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section team" id="team">
+            <div class="container team-layout">
+                <div class="team-intro">
+                    <h2 class="section-title" data-words>Meet Our Team</h2>
+                    <p>The professionals behind Yatharoop Realstate and Construction.</p>
+                </div>
+                <div class="team-grid">
+                    <article class="team-card">
+                        <div class="frame" data-clip><div class="zoom"><img src="assets/images/team/rabin-bhandari.webp" width="600" height="750" alt="Rabin Bhandari" loading="lazy" decoding="async"></div></div>
+                        <h3>Rabin Bhandari</h3>
+                        <p class="designation">CEO and Supplier</p>
+                        <div class="team-social">
+                            <a href="https://wa.me/9779842598443" aria-label="Rabin Bhandari on WhatsApp"><span class="underline">WhatsApp</span></a>
+                            <a href="https://www.facebook.com/rabin.bhandari.923" aria-label="Rabin Bhandari on Facebook"><span class="underline">Facebook</span></a>
+                            <a href="mailto:Yatharoopconstruction@gmail.com" aria-label="Email Rabin Bhandari"><span class="underline">Email</span></a>
+                        </div>
+                    </article>
+                    <article class="team-card">
+                        <div class="frame" data-clip><div class="zoom"><img src="assets/images/team/nishan-parajuli.webp" width="864" height="1080" alt="Nishan Parajuli" loading="lazy" decoding="async"></div></div>
+                        <h3>Nishan Parajuli</h3>
+                        <p class="designation">Mechanical Engineer and Project Lead</p>
+                        <div class="team-social">
+                            <a href="https://wa.me/9779862159865" aria-label="Nishan Parajuli on WhatsApp"><span class="underline">WhatsApp</span></a>
+                            <a href="https://www.facebook.com/nshnparajuli" aria-label="Nishan Parajuli on Facebook"><span class="underline">Facebook</span></a>
+                            <a href="mailto:Yatharoopconstruction@gmail.com" aria-label="Email Nishan Parajuli"><span class="underline">Email</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        </div>
+    </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-logo-section">
-                    <div class="footer-logo">
-                        <img src="images/Yatharoop.png" alt="Yatharoop Realstate and Construction Pvt.Ltd Logo">
-                    </div>
+            <div class="footer-grid" data-stagger>
+                <div class="footer-about">
+                    <img class="footer-logo" src="assets/images/brand/wordmark.webp" width="900" height="180" alt="Yatharoop Realstate and Construction Pvt.Ltd Logo" loading="lazy">
                     <p>Building trust through quality construction and reliable real estate services across Nepal.</p>
                 </div>
-
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
+                <div>
+                    <h2>Quick Links</h2>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                        <li><a href="services.html">Services</a></li>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
                     </ul>
                 </div>
-
-                <div class="footer-contact">
-                    <h4>Contact Us</h4>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>Urlabari, Nepal</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-phone"></i>
-                        <p>+977 9862159865</p>
-                        <p>+977 9842598443</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-envelope"></i>
-                        <p>Yatharoopconstruction@gmail.com</p>
-                    </div>
+                <div>
+                    <h2>Contact Us</h2>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Urlabari%2C+Nepal" target="_blank" rel="noopener noreferrer">Urlabari, Nepal</a></li>
+                        <li><a href="tel:+9779862159865">+977 9862159865</a></li>
+                        <li><a href="tel:+9779842598443">+977 9842598443</a></li>
+                        <li><a href="mailto:Yatharoopconstruction@gmail.com">Yatharoopconstruction@gmail.com</a></li>
+                    </ul>
                 </div>
             </div>
-
             <div class="copyright">
                 <p>&copy; 2025 Yatharoop Realstate and Construction Pvt.Ltd. All Rights Reserved.</p>
-                <div class="designer-credit">
-                    <p>Designed by <a href="https://www.bhandaridipesh.com.np/" target="_blank"
-                            rel="noopener noreferrer">Xurde</a></p>
-                </div>
+                <p>Designed by <a href="https://www.bhandaridipesh.com.np/" target="_blank" rel="noopener noreferrer">Xurde</a></p>
             </div>
         </div>
     </footer>
-
-    <!-- Custom JS -->
-    <script src="script.js"></script>
 </body>
 
 </html>
