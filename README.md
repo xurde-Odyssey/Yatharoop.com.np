@@ -1,8 +1,8 @@
-# Yatharoop Realstate and Construction Pvt. Ltd
+# Yatharoop Real Estate and Construction Pvt. Ltd
 
 **Building the Future, Restoring the Past**
 
-Yatharoop Realstate and Construction Pvt. Ltd brings you premium living spaces and commercial landmarks designed for the modern world.  
+Yatharoop Real Estate and Construction Pvt. Ltd brings you premium living spaces and commercial landmarks designed for the modern world.
 
 This project showcases our company website built using **HTML, CSS, and JavaScript**, highlighting our services, projects, and contact information.
 
