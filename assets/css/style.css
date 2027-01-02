@@ -242,7 +242,7 @@ p { text-wrap: pretty; }
 
 .meaning { margin-bottom: 2.25rem; padding-block: 1.25rem; border-block: 1px solid var(--line); }
 .meaning dt { font: 400 1.35rem/1.4 var(--font-heading); color: var(--primary-color); }
-.meaning [lang], .intro-meaning [lang] { font-family: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif; }
+.meaning [lang], .intro-script { font-family: 'Tiro Devanagari Sanskrit', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif; }
 .meaning [lang] { margin-right: 0.6rem; font-size: 1.9rem; color: var(--gold-ink); }
 .meaning dd { margin-top: 0.3rem; }
 .meaning dd span { color: var(--text-muted); white-space: nowrap; }
@@ -474,37 +474,56 @@ p { text-wrap: pretty; }
   *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; }
 }
 
-/* Logo intro: the camera approaches the logo, holds, then passes through it.
-   Real perspective (translateZ) gives the natural acceleration of getting closer. */
+/* First-visit wordmark reveal */
 .intro-screen { display: none; }
-.intro { --intro: 2.85s; }
-.intro .intro-screen {
-  position: fixed; inset: 0; z-index: 300; display: grid; place-items: center;
-  background: var(--bg-light); perspective: 1000px; overflow: hidden; pointer-events: none;
-  animation: intro-reveal 0.55s ease-in 2.8s both;
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro { --intro: 1.85s; }
+  .intro .intro-screen {
+    position: fixed; inset: 0; z-index: 300; display: grid; place-items: center;
+    pointer-events: none; color: #faf6eb;
+    background: radial-gradient(ellipse at 50% 46%, #223149, var(--primary-color) 72%);
+    animation: intro-dismiss 0.5s ease-in-out var(--intro) both;
+  }
+  .intro-lockup {
+    text-align: center;
+    animation: intro-zoom-out 1.65s var(--ease) both;
+  }
+  .intro-emblem {
+    display: block; width: clamp(4rem, 12vmin, 6.5rem); aspect-ratio: 1;
+    margin: 0 auto clamp(0.75rem, 2vmin, 1.25rem); border-radius: 50%;
+    /* Frame the building symbol above the lettering in the original logo. */
+    background: #faf6eb url("../images/brand/logo.webp") 50% 32% / 190% no-repeat;
+    box-shadow: 0 0 0 1px #dfc384, 0 0 0 5px var(--primary-color), 0 0 0 6px #dfc38455;
+  }
+  .intro-script {
+    display: flex; align-items: center; justify-content: center; gap: 0.85rem;
+    color: #dfc384; font-size: clamp(1.1rem, 3vw, 1.5rem);
+    animation: fade-up 0.55s var(--ease) both;
+  }
+  .intro-script::before, .intro-script::after {
+    content: ""; width: clamp(2rem, 6vw, 4rem); height: 1px; background: currentColor;
+    transform-origin: right; animation: intro-rule 0.75s var(--ease) both;
+  }
+  .intro-script::after { transform-origin: left; }
+  .intro-mask { overflow: hidden; }
+  .intro-name {
+    display: block; font: 400 clamp(3rem, 13vw, 7.5rem)/1.24 var(--font-heading);
+    letter-spacing: -0.045em; padding-inline: 0.08em;
+    animation: rise-word 0.85s var(--ease) 0.1s both;
+  }
+  .intro-meaning {
+    margin-top: 0.8rem; font-size: clamp(0.68rem, 1.4vw, 0.8rem);
+    letter-spacing: 0.23em; text-transform: uppercase; color: #dfc384;
+    animation: fade-up 0.6s var(--ease) 0.45s both;
+  }
 }
-.intro .intro-screen img {
-  width: min(62vw, 400px); transform-origin: 50% 40%;
-  animation: logo-approach 1.6s cubic-bezier(0.16, 0.84, 0.3, 1) both, logo-pass 0.75s cubic-bezier(0.6, 0, 0.9, 0.5) 2.55s forwards;
+@keyframes intro-rule { from { transform: scaleX(0); } }
+@keyframes intro-zoom-out {
+  from { transform: scale(1.28); }
+  to { transform: scale(1); }
 }
-.intro .intro-screen img, .intro-meaning { grid-area: 1 / 1; }
-.intro-meaning {
-  margin-top: calc(min(62vw, 400px) * 0.92); text-align: center; font-size: 1.05rem; color: var(--text-muted);
-  animation: fade-up 0.7s var(--ease) 0.95s both, meaning-out 0.25s ease-in 2.5s forwards;
-}
-.intro-meaning [lang] { display: block; font-size: 1.9rem; line-height: 1.4; color: var(--gold-ink); }
-@keyframes meaning-out { to { opacity: 0; } }
-@keyframes logo-approach {
-  from { transform: translateZ(-5200px) rotateX(10deg); opacity: 0; filter: blur(5px); }
-  35% { opacity: 1; }
-  70% { filter: blur(0); }
-  to { transform: translateZ(0) rotateX(0); opacity: 1; filter: blur(0); }
-}
-@keyframes logo-pass {
-  from { transform: translateZ(0); filter: blur(0); }
-  to { transform: translateZ(900px); filter: blur(6px); }
-}
-@keyframes intro-reveal { to { opacity: 0; visibility: hidden; } }
+@keyframes intro-dismiss { to { opacity: 0; visibility: hidden; } }
 
 /* No room for the drawing on short screens */
 @media (max-height: 620px) { .blueprint { display: none; } }

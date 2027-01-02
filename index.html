@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Construction Company in Urlabari, Eastern Nepal | Yatharoop</title>
+    <title>Yatharoop</title>
     <meta name="description" content="Yatharoop offers house construction, architectural design and real estate services in Urlabari, Morang. Request a site consultation or a construction estimate.">
     <meta name="theme-color" content="#0F172A">
     <link rel="canonical" href="https://yatharoop.com.np/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Yatharoop Real Estate and Construction Pvt. Ltd">
-    <meta property="og:title" content="Construction Company in Urlabari, Eastern Nepal | Yatharoop">
+    <meta property="og:title" content="Yatharoop">
     <meta property="og:description" content="Yatharoop offers house construction, architectural design and real estate services in Urlabari, Morang. Request a site consultation or a construction estimate.">
     <meta property="og:url" content="https://yatharoop.com.np/">
     <meta property="og:image" content="https://yatharoop.com.np/assets/images/brand/share.jpg">
@@ -31,16 +31,15 @@
             if (location.hash) history.replaceState(null, '', location.pathname + location.search);
         }
     </script>
-    <!-- Logo intro: first view of a visit only, never with reduced motion or a link to a section -->
+    <!-- Brand intro: first view of a visit only, never with reduced motion or a link to a section -->
     <script>
         try {
-            if (!location.hash && !sessionStorage.getItem('introSeen') && matchMedia('(min-width: 861px) and (prefers-reduced-motion: no-preference)').matches) {
+            if (!location.hash && !sessionStorage.getItem('introSeen') && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
                 document.documentElement.classList.add('intro');
                 sessionStorage.setItem('introSeen', '1');
             }
         } catch (e) { /* storage blocked: skip the intro */ }
     </script>
-    <link rel="preload" as="image" href="assets/images/brand/logo.webp" media="(min-width: 861px) and (prefers-reduced-motion: no-preference)">
     <link rel="stylesheet" href="assets/css/style.css">
 
     <!-- Animation libraries (self-hosted), then site script -->
@@ -52,7 +51,14 @@
 </head>
 
 <body>
-    <div class="intro-screen" aria-hidden="true"><img src="assets/images/brand/logo.webp" loading="lazy" width="500" height="500" alt=""><p class="intro-meaning"><span lang="sa">यथारूप</span>In its true form</p></div>
+    <div class="intro-screen" aria-hidden="true">
+        <div class="intro-lockup">
+            <span class="intro-emblem"></span>
+            <span class="intro-script" lang="sa">यथारूप</span>
+            <div class="intro-mask"><span class="intro-name">Yatharoop</span></div>
+            <p class="intro-meaning">In its true form</p>
+        </div>
+    </div>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Header / Navigation -->
